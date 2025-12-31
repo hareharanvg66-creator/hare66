@@ -1,0 +1,62 @@
+// Element Selectors
+const showMessageBtn = document.getElementById("show-message-btn");
+const closeMessageBtn = document.getElementById("close-message-btn");
+const letterDisplay = document.getElementById("letter-display");
+const mainControls = document.getElementById("main-controls");
+const thankYouNote = document.getElementById("thank-you-note");
+
+// Open Letter Logic
+showMessageBtn.onclick = () => {
+    mainControls.style.display = "none";
+    letterDisplay.style.display = "block";
+};
+
+// Close Letter Logic
+closeMessageBtn.onclick = () => {
+    letterDisplay.style.display = "none";
+    mainControls.style.display = "block";
+};
+
+/**
+ * Toggles the visibility of idea dropdowns
+ * @param {string} id - The ID of the element to toggle
+ */
+function toggleDropdown(id) {
+    const content = document.getElementById(id);
+    const isVisible = content.style.display === "block";
+    
+    // Hide all other open dropdowns first
+    document.querySelectorAll('.dropdown-content').forEach(d => d.style.display = 'none');
+    
+    // Toggle current
+    content.style.display = isVisible ? "none" : "block";
+}
+
+/**
+ * Clears the opinion textarea
+ */
+function clearText() {
+    document.getElementById("dad-opinion").value = "";
+}
+
+/**
+ * Sends message to WhatsApp and triggers the bottom note
+ */
+function sendWhatsApp() {
+    const phone = "917845284665"; 
+    const message = document.getElementById("dad-opinion").value;
+    
+    if (message.trim() === "") {
+        alert("Please type something first, Aacha!");
+        return;
+    }
+
+    // Show the hidden note with animation
+    thankYouNote.classList.add("slide-in-animation");
+
+    // Construct WhatsApp URL
+    const url = `https://wa.me/${phone}?text=${encodeURIComponent("Aacha's Opinion: " + message)}`;
+    
+    // Open in new tab
+    window.open(url, '_blank');
+}

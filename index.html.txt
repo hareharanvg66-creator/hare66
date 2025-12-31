@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message to Aacha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-page-title">MESSAGE TO AACHA</h1>
+
+    <div class="content-area">
+        <div id="main-controls">
+            <button id="show-message-btn">Open My Message</button>
+
+            <div class="idea-section">
+                <h2 class="idea-title">MY IDEA WITH THE MONEY</h2>
+                <div class="slide-container">
+                    <div class="slide-wrapper">
+                        <div class="slide-option" onclick="toggleDropdown('opt1')">Personal Property</div>
+                        <div id="opt1" class="dropdown-content">
+                            I would like to buy a bike in the future, but as you advised, I will not ask for a single penny from you. I will save and buy it entirely with my own salary.
+                        </div>
+                    </div>
+                    
+                    <div class="slide-wrapper">
+                        <div class="slide-option" onclick="toggleDropdown('opt2')">Investment</div>
+                        <div id="opt2" class="dropdown-content">
+                            My rigid decision to invest money. I would like to assure you that I will invest this money in a fixed deposit or save it carefully for future needs. I will not spend it unnecessarily and will use it responsibly.
+                        </div>
+                        
+                        <div class="feedback-container">
+                            <h3 class="feedback-title">YOUR IDEA WITH MONEY</h3>
+                            <textarea id="dad-opinion" placeholder="Type your opinion here, Aacha..." rows="3"></textarea>
+                            <div class="button-group">
+                                <button class="whatsapp-btn" onclick="sendWhatsApp()">Send to WhatsApp</button>
+                                <button class="clear-btn" onclick="clearText()">Clear</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="slide-wrapper">
+                        <div class="slide-option" onclick="toggleDropdown('opt3')">Home goods</div>
+                        <div id="opt3" class="dropdown-content">
+                            I had considered using this money to update my room furniture, air conditioner, and wardrobe. However, as it is your hard-earned money, I have decided not to spend it and to preserve it with care.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="thank-you-note" class="bottom-thank-you-note">
+                <strong>Note for you, Aacha:</strong><br>
+                I remember you mentioned a refurbished laptop a few months ago and that you would buy it when saving money came to me. And I realize that you might have been planning to get me one. However, I don't need a laptop right now. Considering future updates like Windows 12, some major updates in the tech industry, I suggest that if I need a laptop, I will let you know, and then we can get the latest one.
+                <br><br>
+                Thank you for your thoughtfulness and support. 😊
+            </div>
+        </div>
+
+        <div id="letter-display">
+            <h2 class="letter-heading">Dearest Aacha,</h2>
+            <p>
+                Thank you for saving your 18 years hard-earned money for me and giving to me when I turned 20. I truly appreciate your effort, care, and support. It means a lot to me. And I swear that I will save your money or I will spend the money properly. And I have attached my idea of spending money. You can see my ideas in MY IDEA WITH THE MONEY.
+            </p>
+
+            <h4>With my all love,</h4>
+            <p>Hareharan VG</p>
+            <button id="close-message-btn">Close Message</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
